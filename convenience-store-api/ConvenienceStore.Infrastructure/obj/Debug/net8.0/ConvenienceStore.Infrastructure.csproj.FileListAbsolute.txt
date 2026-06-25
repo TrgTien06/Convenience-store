@@ -17,3 +17,4 @@ C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceSto
 C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Infrastructure\obj\Debug\net8.0\ref\ConvenienceStore.Infrastructure.dll
 C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Infrastructure\bin\Debug\net8.0\ConvenienceStore.Infrastructure.runtimeconfig.json
 C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Infrastructure\obj\Debug\net8.0\ConvenienceStore.Infrastructure.genruntimeconfig.cache
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Infrastructure\obj\Debug\net8.0\ConvenienceStore.Infrastructure.sourcelink.json

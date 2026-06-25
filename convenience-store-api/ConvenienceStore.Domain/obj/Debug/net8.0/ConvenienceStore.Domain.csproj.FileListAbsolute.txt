@@ -9,3 +9,4 @@ C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceSto
 C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Domain\obj\Debug\net8.0\refint\ConvenienceStore.Domain.dll
 C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Domain\obj\Debug\net8.0\ConvenienceStore.Domain.pdb
 C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Domain\obj\Debug\net8.0\ref\ConvenienceStore.Domain.dll
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Domain\obj\Debug\net8.0\ConvenienceStore.Domain.sourcelink.json

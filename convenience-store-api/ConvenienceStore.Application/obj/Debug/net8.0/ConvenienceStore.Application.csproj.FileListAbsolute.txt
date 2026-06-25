@@ -13,3 +13,4 @@ C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceSto
 C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Application\obj\Debug\net8.0\refint\ConvenienceStore.Application.dll
 C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Application\obj\Debug\net8.0\ConvenienceStore.Application.pdb
 C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Application\obj\Debug\net8.0\ref\ConvenienceStore.Application.dll
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Application\obj\Debug\net8.0\ConvenienceStore.Application.sourcelink.json

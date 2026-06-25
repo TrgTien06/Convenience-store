@@ -87,6 +87,37 @@ public class OrderService : IOrderService
             subtotal += lineTotal;
         }
 
+        // NEW: Calculate shipping and discount
+        decimal shippingFee = dto.OrderType == "ONLINE" ? 15000 : 0;
+        decimal discountAmount = 0;
+        int? appliedCouponId = null;
+
+        if (!string.IsNullOrEmpty(dto.CouponCode))
+        {
+            var coupon = await _context.Coupons.FirstOrDefaultAsync(c => c.Code == dto.CouponCode.ToUpper() && c.IsActive == 'Y');
+            if (coupon != null && DateTime.Now >= coupon.StartDate && DateTime.Now <= coupon.EndDate && coupon.CurrentUsage < coupon.MaxUsage && (subtotal + shippingFee) >= (coupon.MinOrderAmount ?? 0))
+            {
+                int userUsage = await _context.CouponUsages.CountAsync(u => u.CouponId == coupon.CouponId && u.CustomerId == customerId);
+                if (userUsage < coupon.MaxUsagePerCustomer)
+                {
+                    appliedCouponId = coupon.CouponId;
+                    if (coupon.DiscountType == "PERCENT")
+                    {
+                        discountAmount = Math.Round((subtotal + shippingFee) * coupon.DiscountValue / 100);
+                        if (coupon.MaxDiscountAmount.HasValue && discountAmount > coupon.MaxDiscountAmount.Value)
+                            discountAmount = coupon.MaxDiscountAmount.Value;
+                    }
+                    else
+                    {
+                        discountAmount = coupon.DiscountValue;
+                    }
+                    
+                    if (discountAmount > (subtotal + shippingFee))
+                        discountAmount = subtotal + shippingFee;
+                }
+            }
+        }
+
         // 3. Tao Order (trigger TRG_ORDER_TOTAL se tinh TOTAL_AMOUNT)
         var order = new Order
         {
@@ -95,9 +126,9 @@ public class OrderService : IOrderService
             OrderType = dto.OrderType,
             Status = OrderStatuses.Pending,
             Subtotal = subtotal,
-            ShippingFee = 0,
-            DiscountAmount = 0,
-            TotalAmount = subtotal, // Trigger se tinh lai
+            ShippingFee = shippingFee,
+            DiscountAmount = discountAmount,
+            TotalAmount = subtotal + shippingFee - discountAmount, // Trigger se tinh lai
             PaymentMethod = dto.PaymentMethod,
             PaymentStatus = PaymentStatuses.Unpaid,
             DeliveryAddressId = dto.DeliveryAddressId,
@@ -107,6 +138,27 @@ public class OrderService : IOrderService
 
         await _unitOfWork.Orders.AddAsync(order);
         await _unitOfWork.SaveChangesAsync();
+
+        // Record coupon usage
+        if (appliedCouponId.HasValue && discountAmount > 0)
+        {
+            var couponUsage = new CouponUsage
+            {
+                CouponId = appliedCouponId.Value,
+                CustomerId = customerId,
+                OrderId = order.OrderId,
+                DiscountApplied = discountAmount,
+                UsedAt = DateTime.UtcNow
+            };
+            await _context.CouponUsages.AddAsync(couponUsage);
+            
+            var couponToUpdate = await _context.Coupons.FindAsync(appliedCouponId.Value);
+            if (couponToUpdate != null)
+            {
+                couponToUpdate.CurrentUsage += 1;
+                _context.Coupons.Update(couponToUpdate);
+            }
+        }
 
         // 4. Them OrderItems (trigger TRG_INV_ON_ORDER se tru kho)
         foreach (var oi in orderItems)

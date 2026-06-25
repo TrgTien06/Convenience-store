@@ -29,7 +29,7 @@ public class StaffController : ControllerBase
                 s.FullName,
                 s.Phone,
                 s.Role,
-                s.Username,
+                s.Email,
                 IsActive = s.IsActive.ToString()
             })
             .OrderBy(s => s.FullName)
@@ -48,7 +48,7 @@ public class StaffController : ControllerBase
             FullName = dto.FullName,
             Phone = dto.Phone,
             Role = dto.Role,
-            Username = dto.Username,
+            Email = dto.Email,
             PasswordHash = "hashed_" + dto.Password,
             IsActive = 'Y'
         };
@@ -79,6 +79,6 @@ public class CreateStaffDto
     public string FullName { get; set; } = string.Empty;
     public string Phone { get; set; } = string.Empty;
     public string Role { get; set; } = string.Empty;
-    public string Username { get; set; } = string.Empty;
+    public string Email { get; set; } = string.Empty;
     public string Password { get; set; } = string.Empty;
 }

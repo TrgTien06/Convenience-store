@@ -113,6 +113,7 @@ export default function CheckoutPage() {
         paymentMethod: form.paymentMethod,
         deliveryAddressId: deliveryAddressId,
         notes: form.notes || null,
+        couponCode: couponValid ? couponCode : null,
         items: items.map((item) => ({
           productId: item.productId,
           quantity: item.quantity,

@@ -168,3 +168,4 @@ C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceSto
 C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.API\bin\Debug\net8.0\RBush.dll
 C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.API\bin\Debug\net8.0\SixLabors.Fonts.dll
 C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.API\bin\Debug\net8.0\System.IO.Packaging.dll
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.API\obj\Debug\net8.0\ConvenienceStore.API.sourcelink.json

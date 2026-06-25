@@ -7,6 +7,7 @@ public class CreateOrderDto
     public string? PaymentMethod { get; set; }
     public int? DeliveryAddressId { get; set; }
     public string? Notes { get; set; }
+    public string? CouponCode { get; set; }
     public List<CreateOrderItemDto> Items { get; set; } = new();
 }
 
