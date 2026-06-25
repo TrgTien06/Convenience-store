@@ -1,0 +1,26 @@
+2026-03-28 23:03:52.230 +07:00 [INF] Convenience Store API dang khoi dong...
+2026-03-28 23:03:52.279 +07:00 [INF] User profile is available. Using 'C:\Users\Tien\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-03-28 23:03:52.291 +07:00 [INF] Creating key {1b5f609c-fa5d-4846-9b10-49ece8ab6db9} with creation date 2026-03-28 16:03:52Z, activation date 2026-03-28 16:03:52Z, and expiration date 2026-06-26 16:03:52Z.
+2026-03-28 23:03:52.303 +07:00 [INF] Writing data to file 'C:\Users\Tien\AppData\Local\ASP.NET\DataProtection-Keys\key-1b5f609c-fa5d-4846-9b10-49ece8ab6db9.xml'.
+2026-03-28 23:03:52.427 +07:00 [INF] Now listening on: http://localhost:5035
+2026-03-28 23:03:52.430 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-28 23:03:52.430 +07:00 [INF] Hosting environment: Development
+2026-03-28 23:03:52.431 +07:00 [INF] Content root path: C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.API
+2026-03-28 23:04:35.268 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5035/swagger - null null
+2026-03-28 23:04:35.325 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5035/swagger - 301 0 null 58.2684ms
+2026-03-28 23:04:35.330 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5035/swagger/index.html - null null
+2026-03-28 23:04:35.395 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5035/swagger/index.html - 200 null text/html;charset=utf-8 64.5968ms
+2026-03-28 23:04:35.414 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5035/swagger/swagger-ui.css - null null
+2026-03-28 23:04:35.414 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5035/swagger/index.css - null null
+2026-03-28 23:04:35.419 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5035/swagger/swagger-ui-bundle.js - null null
+2026-03-28 23:04:35.419 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5035/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-28 23:04:35.419 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5035/swagger/index.js - null null
+2026-03-28 23:04:35.425 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5035/swagger/index.js - 200 null application/javascript;charset=utf-8 5.155ms
+2026-03-28 23:04:35.429 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5035/swagger/index.css - 200 152 text/css 15.4021ms
+2026-03-28 23:04:35.429 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5035/swagger/swagger-ui.css - 200 26479 text/css 15.6901ms
+2026-03-28 23:04:35.436 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5035/swagger/swagger-ui-standalone-preset.js - 200 76613 text/javascript 17.2776ms
+2026-03-28 23:04:35.436 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5035/swagger/swagger-ui-bundle.js - 200 418181 text/javascript 17.3029ms
+2026-03-28 23:04:35.559 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5035/swagger/v1/swagger.json - null null
+2026-03-28 23:04:35.572 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5035/swagger/favicon-32x32.png - null null
+2026-03-28 23:04:35.576 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5035/swagger/favicon-32x32.png - 200 628 image/png 3.257ms
+2026-03-28 23:04:35.663 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5035/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 104.6432ms

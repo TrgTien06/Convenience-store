@@ -1,0 +1,11 @@
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Domain\bin\Debug\net8.0\ConvenienceStore.Domain.deps.json
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Domain\bin\Debug\net8.0\ConvenienceStore.Domain.dll
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Domain\bin\Debug\net8.0\ConvenienceStore.Domain.pdb
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Domain\obj\Debug\net8.0\ConvenienceStore.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Domain\obj\Debug\net8.0\ConvenienceStore.Domain.AssemblyInfoInputs.cache
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Domain\obj\Debug\net8.0\ConvenienceStore.Domain.AssemblyInfo.cs
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Domain\obj\Debug\net8.0\ConvenienceStore.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Domain\obj\Debug\net8.0\ConvenienceStore.Domain.dll
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Domain\obj\Debug\net8.0\refint\ConvenienceStore.Domain.dll
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Domain\obj\Debug\net8.0\ConvenienceStore.Domain.pdb
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Domain\obj\Debug\net8.0\ref\ConvenienceStore.Domain.dll

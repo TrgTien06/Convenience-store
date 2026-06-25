@@ -1,0 +1,15 @@
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Application\bin\Debug\net8.0\ConvenienceStore.Application.deps.json
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Application\bin\Debug\net8.0\ConvenienceStore.Application.dll
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Application\bin\Debug\net8.0\ConvenienceStore.Application.pdb
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Application\bin\Debug\net8.0\ConvenienceStore.Domain.dll
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Application\bin\Debug\net8.0\ConvenienceStore.Domain.pdb
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Application\obj\Debug\net8.0\ConvenienceStore.Application.csproj.AssemblyReference.cache
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Application\obj\Debug\net8.0\ConvenienceStore.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Application\obj\Debug\net8.0\ConvenienceStore.Application.AssemblyInfoInputs.cache
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Application\obj\Debug\net8.0\ConvenienceStore.Application.AssemblyInfo.cs
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Application\obj\Debug\net8.0\ConvenienceStore.Application.csproj.CoreCompileInputs.cache
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Application\obj\Debug\net8.0\Convenie.37FC14A0.Up2Date
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Application\obj\Debug\net8.0\ConvenienceStore.Application.dll
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Application\obj\Debug\net8.0\refint\ConvenienceStore.Application.dll
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Application\obj\Debug\net8.0\ConvenienceStore.Application.pdb
+C:\Users\Tien\Desktop\code\ConvenienceStore\convenience-store-api\ConvenienceStore.Application\obj\Debug\net8.0\ref\ConvenienceStore.Application.dll
